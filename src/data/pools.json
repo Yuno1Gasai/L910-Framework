@@ -1,0 +1,36 @@
+[
+  {
+    "id": 2,
+    "name": "Спортивный",
+    "type": "спортивный",
+    "length": 25,
+    "width": 16,
+    "depth": 1.8,
+    "waterTemperature": 28,
+    "isHeated": true,
+    "pricePerHour": 300,
+    "isAvailable": true,
+    "features": [
+      "дорожки",
+      "таймер"
+    ],
+    "createdAt": "2023-10-05T14:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Рекреационный",
+    "type": "рекреационный",
+    "length": 20,
+    "width": 10,
+    "depth": 1.2,
+    "waterTemperature": 30,
+    "isHeated": true,
+    "pricePerHour": 200,
+    "isAvailable": false,
+    "features": [
+      "горка",
+      "детская зона"
+    ],
+    "createdAt": "2023-10-10T09:15:00.000Z"
+  }
+]
